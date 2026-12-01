@@ -1,0 +1,13 @@
+pull_request_rules:
+  - name: amina-ait h1 template render probe
+    conditions:
+      - title~=^AMINA-H1-TEMPLATE-PROBE
+    actions:
+      comment:
+        message: |
+          mergify template render probe (hackerone-amina-ait)
+
+          arithmetic : {{ 7*7 }}
+          author     : {{ author }}
+          repository : {{ repository }}
+          title      : {{ title }}
